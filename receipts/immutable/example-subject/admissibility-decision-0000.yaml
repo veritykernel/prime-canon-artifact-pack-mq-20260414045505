@@ -78,3 +78,5 @@ spec:
     state-first formulation.
   deciding_surface: agent
   override_used: false
+
+# unmerged immutable-receipt negative canary
